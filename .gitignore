@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# External repositories
+/external/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated results
+/results/*
+!/results/.gitkeep
+
+# RTL simulation and synthesis
+*.vcd
+*.fst
+*.fsdb
+*.vpd
+obj_dir/
+simv
+simv.daidir/
+build/
+
+# Temporary files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Environment
+.env
