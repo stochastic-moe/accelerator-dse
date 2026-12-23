@@ -1,0 +1,24 @@
+workload:
+
+  rank_sizes:
+    M: 4
+    N: 6
+    K: 8
+
+  bits_per_value:
+    All: 16
+
+  einsums:
+    - name: GEMM
+
+      tensor_accesses:
+
+        - name: A
+          projection: [m, k]
+
+        - name: B
+          projection: [k, n]
+
+        - name: C
+          projection: [m, n]
+          output: True
