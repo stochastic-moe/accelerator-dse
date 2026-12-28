@@ -1,0 +1,54 @@
+arch:
+  nodes:
+
+  - !Memory
+    name: MainMemory
+    size: inf
+    area: 0
+    leak_power: 0
+
+    actions:
+      - name: read
+        energy: 0
+        throughput: inf
+        latency: 0
+
+      - name: write
+        energy: 0
+        throughput: inf
+        latency: 0
+
+    tensors:
+      keep: All
+
+  - !Memory
+    name: Accumulator
+    size: 16
+    area: 1e-10
+    leak_power: 0
+
+    actions:
+      - name: read
+        energy: 0
+        throughput: inf
+        latency: 0
+
+      - name: write
+        energy: 0
+        throughput: inf
+        latency: 0
+
+    tensors:
+      keep: C
+      may_keep: C
+
+  - !Compute
+    name: MAC
+    area: 1e-9
+    leak_power: 1e-5
+
+    actions:
+      - name: compute
+        energy: 1e-12
+        throughput: 200e6
+        latency: 0
